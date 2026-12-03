@@ -1,6 +1,6 @@
 @use '../../../farmers-gov-design-system/scss/elements/colors' as DSColors;
+@use "../../../farmers-gov-design-system/scss/path-helper" as DSPathHelper;
 @use '../mixins/mobile-mixins' as DSMobileMixins;
-
 // DIVIDERS
 
 // Tool Dividers
@@ -45,7 +45,7 @@
     margin-top: -13px;
     margin-left: -25px;
     background-color: #fff;
-    background-image: image("leaves.svg");
+    background-image: DSPathHelper.image("leaves.svg");
     background-position: center;
     background-repeat: no-repeat;
     padding: 0 14px;
